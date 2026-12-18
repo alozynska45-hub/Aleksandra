@@ -43,6 +43,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -126,7 +127,6 @@
               ]
             },
             "id": "582b0719-e3d0-4055-96bc-f521999c9461",
-            "zIndex": 1,
             "data": {
               "type": "tm.Process",
               "name": "aplikacja frontend",
@@ -145,11 +145,11 @@
           {
             "position": {
               "x": 590,
-              "y": 280
+              "y": 310
             },
             "size": {
               "width": 140,
-              "height": 170
+              "height": 140
             },
             "attrs": {
               "text": {
@@ -163,6 +163,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -246,7 +247,6 @@
               ]
             },
             "id": "a397ba62-8d35-41da-84fd-2dfa40de08d1",
-            "zIndex": 2,
             "data": {
               "type": "tm.Process",
               "name": "aplikacja backend",
@@ -283,6 +283,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -366,7 +367,6 @@
               ]
             },
             "id": "fa14046e-5a11-44b5-9664-623238736116",
-            "zIndex": 3,
             "data": {
               "type": "tm.Actor",
               "name": "zewnętrzny operator płatności",
@@ -400,6 +400,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 4,
             "ports": {
               "groups": {
                 "top": {
@@ -483,7 +484,6 @@
               ]
             },
             "id": "07662569-73ff-4fa7-bb14-645a4880d03b",
-            "zIndex": 4,
             "data": {
               "type": "tm.Actor",
               "name": "restauracja\n (dostawca - menu w systemie)",
@@ -517,6 +517,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 5,
             "ports": {
               "groups": {
                 "top": {
@@ -600,7 +601,6 @@
               ]
             },
             "id": "09a77b18-6ed9-4c0a-8721-5d87fabcda6e",
-            "zIndex": 5,
             "data": {
               "type": "tm.Actor",
               "name": "dostawca",
@@ -634,6 +634,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 6,
             "ports": {
               "groups": {
                 "top": {
@@ -717,7 +718,6 @@
               ]
             },
             "id": "291bc677-e230-4d9e-8dc2-9896b203cf3c",
-            "zIndex": 6,
             "data": {
               "type": "tm.Actor",
               "name": "klient",
@@ -754,6 +754,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 7,
             "ports": {
               "groups": {
                 "top": {
@@ -837,7 +838,6 @@
               ]
             },
             "id": "1ce3caa5-03cb-4caf-83c3-d4f2396dfa19",
-            "zIndex": 7,
             "data": {
               "type": "tm.Store",
               "name": "baza zamówień i dostaw",
@@ -878,6 +878,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 8,
             "ports": {
               "groups": {
                 "top": {
@@ -961,7 +962,6 @@
               ]
             },
             "id": "30f416a6-11e3-47ac-9d2a-7edef0b735fe",
-            "zIndex": 8,
             "data": {
               "type": "tm.Store",
               "name": "baza danych użytkowników, \nrestauracji i klientów",
@@ -999,6 +999,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 9,
             "ports": {
               "groups": {
                 "top": {
@@ -1082,7 +1083,6 @@
               ]
             },
             "id": "2fb24e4d-4687-41ed-8193-c142b8641611",
-            "zIndex": 9,
             "data": {
               "type": "tm.Process",
               "name": "płatności",
@@ -1097,58 +1097,6 @@
               "privilegeLevel": "",
               "threats": []
             }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "3ff3b833-7518-4d85-becd-4b49bdc668e2",
-            "source": {
-              "x": 730,
-              "y": 359
-            },
-            "target": {
-              "cell": "1ce3caa5-03cb-4caf-83c3-d4f2396dfa19",
-              "port": "0957eeae-8f93-425f-a6a9-64f6b6d98578"
-            },
-            "vertices": [
-              {
-                "x": 1000,
-                "y": 320
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -1196,6 +1144,406 @@
               "port": "a8ea47ea-6a75-4284-9c19-a44d3124c9b2"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "dane kont",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "dane kont"
+            ],
+            "id": "04dc8e97-72ee-407e-b144-7dd64ca1d2d2",
+            "source": {
+              "x": 730,
+              "y": 358
+            },
+            "target": {
+              "cell": "30f416a6-11e3-47ac-9d2a-7edef0b735fe",
+              "port": "7d95b5cd-8e5c-4d76-824a-7d505c8a3d17"
+            },
+            "vertices": [
+              {
+                "x": 910,
+                "y": 310
+              },
+              {
+                "x": 1000,
+                "y": 270
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "dane zamówienia\n",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "dane zamówienia\n"
+            ],
+            "id": "629958d2-01d1-4414-bc73-18d63e158af2",
+            "source": {
+              "x": 649,
+              "y": 180
+            },
+            "target": {
+              "cell": "a397ba62-8d35-41da-84fd-2dfa40de08d1",
+              "port": "a8ea47ea-6a75-4284-9c19-a44d3124c9b2"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "status płatności",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "status płatności"
+            ],
+            "id": "8f66bd19-b02e-4604-87f8-79bfcca9a967",
+            "source": {
+              "x": 710,
+              "y": 330
+            },
+            "target": {
+              "cell": "2fb24e4d-4687-41ed-8193-c142b8641611",
+              "port": "fa59d32b-50ce-4bcb-bb55-f4169437851c"
+            },
+            "vertices": [
+              {
+                "x": 790,
+                "y": 280
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "zamówienia i dostawy",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "zamówienia i dostawy"
+            ],
+            "id": "4f881ef6-1485-4205-a952-24746dc53335",
+            "source": {
+              "x": 730,
+              "y": 359
+            },
+            "target": {
+              "cell": "1ce3caa5-03cb-4caf-83c3-d4f2396dfa19",
+              "port": "d63e4efa-9dfa-4c29-af5a-6c17382bca88"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "9e006cf3-df96-4466-a60e-9c1888220072",
+            "source": {
+              "x": 730,
+              "y": 120
+            },
+            "target": {
+              "cell": "2fb24e4d-4687-41ed-8193-c142b8641611",
+              "port": "c3ed3461-b1e6-4e76-866a-2f5b045cfb7f"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "menu i nowe zamówienia",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "menu i nowe zamówienia"
+            ],
+            "id": "8f3376fc-7378-4ef7-884f-a55520e2c472",
+            "source": {
+              "x": 270,
+              "y": 180
+            },
+            "target": {
+              "cell": "a397ba62-8d35-41da-84fd-2dfa40de08d1",
+              "port": "a8ea47ea-6a75-4284-9c19-a44d3124c9b2"
+            },
+            "vertices": [
+              {
+                "x": 420,
+                "y": 220
+              },
+              {
+                "x": 460,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "zlecenie i status dostawy",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "zlecenie i status dostawy"
+            ],
+            "id": "c5993965-734d-4981-9a90-2c98fc86339a",
+            "source": {
+              "x": 211,
+              "y": 271
+            },
+            "target": {
+              "cell": "a397ba62-8d35-41da-84fd-2dfa40de08d1",
+              "port": "a8ea47ea-6a75-4284-9c19-a44d3124c9b2"
+            },
+            "vertices": [
+              {
+                "x": 410,
+                "y": 330
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "f8fc0942-4da9-4f49-b008-f9cd281fa085",
+            "source": {
+              "x": 255,
+              "y": 375
+            },
+            "target": {
+              "x": 355,
+              "y": 475
+            }
           }
         ]
       }
