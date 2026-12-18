@@ -40,14 +40,14 @@
             "labels": [
               "Trust Boundary"
             ],
-            "id": "d32dffce-1584-484a-8716-fcabd2b70cbc",
+            "id": "84b69b08-1085-475e-b615-ad1f99d67756",
             "source": {
-              "x": 940,
-              "y": -60
+              "x": 935,
+              "y": 30
             },
             "target": {
-              "x": 1040,
-              "y": 40
+              "x": 1035,
+              "y": 130
             }
           },
           {
@@ -1903,8 +1903,8 @@
             },
             "visible": true,
             "shape": "td-text-block",
-            "id": "be26883e-71a8-4939-969a-e0fa853ef8e9",
             "zIndex": 12,
+            "id": "be26883e-71a8-4939-969a-e0fa853ef8e9",
             "data": {
               "type": "tm.Text",
               "name": "granica zaufania / internet",
